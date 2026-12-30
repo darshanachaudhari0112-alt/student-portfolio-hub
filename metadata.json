@@ -1,0 +1,6 @@
+{
+  "name": "Students Portfolio Hub",
+  "description": "Show Your Skills. Share Your Work. Build Your Future. A modern digital portfolio platform where college students showcase projects, skills, certificates, and resumes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
